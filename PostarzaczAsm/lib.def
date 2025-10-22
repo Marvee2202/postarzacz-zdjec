@@ -1,0 +1,3 @@
+LIBRARY Postarzacz
+EXPORTS MakeSepia
+EXPORTS MakeGreyscaleNoise
